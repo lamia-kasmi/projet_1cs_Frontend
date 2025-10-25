@@ -1,0 +1,71 @@
+.event-heure-sup {
+    background-color: #7D4FFE !important;
+    color: white;
+  }
+  
+  .event-partiellement-heure-sup {
+    background-color: #C49FFF !important;
+    color: white;
+  }
+  
+  .event-charge {
+    background-color: #FFD0E6!important;
+    color: white;
+  }
+  
+  .popup-heure-sup .e-event-popup {
+    background-color: #7D4FFE !important;
+    color: white;
+  }
+  
+  .popup-partiellement-heure-sup .e-event-popup {
+    background-color: #C49FFF !important;
+    color: white;
+  }
+  
+  .popup-charge .e-event-popup {
+    background-color: #FFD0E6 !important;
+    color: white;
+  }
+
+
+
+  /* Assuming you want to change the background color of the header */
+.e-popup-header {
+    background-color: #7D4FFE;
+  }
+  
+  /* If you want to change the color of the subject text */
+  .e-subject {
+    color: white;
+  }
+  /* Change background color of the popup */
+.e-quick-popup-wrapper {
+    background-color: white;
+  }
+  
+  /* Change color of the subject text */
+  .e-subject {
+    color: white;
+  }
+  
+  /* Change color of the date-time details */
+  .e-date-time-details {
+    color: red;
+  }
+  
+  /* Change color of the location details */
+  .e-location-details {
+    color: red;
+  }
+  
+  /* Change color of the description details */
+  .e-description-details {
+    color: red;
+  }
+  
+  /* Change color of the buttons */
+  .e-event-edit, .e-event-delete {
+    background-color: white;
+    color: white; /* Text color */
+  }

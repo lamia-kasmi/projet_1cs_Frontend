@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+.option-style {
+    background-color: white; /* Définissez la couleur de fond des options */
+    color: black; 
+    /* Définissez la couleur du texte des options */
+    
+}
+.hoverOptionStyle:hover {
+    background-color: lightgray; /* Couleur de fond au survol */
+    color: black; /* Couleur du texte au survol */
+}
